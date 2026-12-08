@@ -10,7 +10,7 @@
     "hono": "^5.0.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "beta",
+    "@cloudflare/vite-plugin": "^2.0.0-rc.10",
     "@hono/cli": "^1.0.0",
     "cf": "^1.0.0-rc.9",
     "typescript": "^7.0.2",
